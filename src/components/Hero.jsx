@@ -37,8 +37,6 @@ const Hero = () => (
           <div className="trust-item"><span className="trust-num">10+</span><span className="trust-label">Years Open</span></div>
           <div className="trust-divider" />
           <div className="trust-item"><span className="trust-num">500+</span><span className="trust-label">Happy Clients</span></div>
-          <div className="trust-divider" />
-          <div className="trust-item"><span className="trust-num">4.9★</span><span className="trust-label">Google Rating</span></div>
         </div>
 
         {/* Book on WhatsApp — below trust bar */}
