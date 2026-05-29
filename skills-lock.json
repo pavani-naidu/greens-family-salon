@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "ui-ux-pro-max": {
+      "source": "jstarfilms/vibecode-protocol-suite",
+      "sourceType": "github",
+      "skillPath": "assets/.agent/skills/ui-ux-pro-max/SKILL.md",
+      "computedHash": "a714465b3405363c306e7e8fb864e2170650bc2285cd4718e48e64652f7d6f23"
+    }
+  }
+}
