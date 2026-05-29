@@ -23,7 +23,15 @@
 }
 
 .logo-wrap { display: flex; align-items: center; flex-shrink: 0; }
-.nav-logo   { height: 48px; width: auto; object-fit: contain; }
+.nav-logo   {
+  height: 64px;
+  width: auto;
+  object-fit: contain;
+  transition: height 0.3s ease;
+}
+.navbar.scrolled .nav-logo {
+  height: 52px;
+}
 
 .desktop-links {
   display: flex;
@@ -85,4 +93,13 @@
 @media (max-width: 900px) {
   .desktop-links, .nav-cta { display: none; }
   .burger { display: flex; }
+}
+
+@media (max-width: 480px) {
+  .nav-logo {
+    height: 54px;
+  }
+  .navbar.scrolled .nav-logo {
+    height: 46px;
+  }
 }

@@ -122,6 +122,35 @@
 @media (max-width: 640px) {
   .hero-overlay { background: linear-gradient(to bottom, rgba(255,255,255,0.97) 0%, rgba(255,255,255,0.88) 100%); }
   .hero-btns    { flex-direction: column; }
-  .hero-trust   { flex-wrap: wrap; gap: 1rem; }
+  .hero-trust   {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-around;
+    align-items: center;
+    gap: 0.35rem;
+    padding: 0.75rem 0.5rem;
+    width: 100%;
+    max-width: 420px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .trust-item {
+    flex: 1;
+    min-width: 0;
+  }
+  .trust-num {
+    font-size: 1.1rem;
+  }
+  .trust-label {
+    font-size: 0.58rem;
+    white-space: normal;
+    text-align: center;
+    line-height: 1.25;
+    letter-spacing: 0.02em;
+  }
+  .trust-divider {
+    height: 24px;
+    flex-shrink: 0;
+  }
   .hero-title   { font-size: 2.8rem; }
 }

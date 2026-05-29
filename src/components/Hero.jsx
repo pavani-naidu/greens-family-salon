@@ -1,4 +1,3 @@
-import React from 'react';
 import { Calendar, ArrowDown } from 'lucide-react';
 import './Hero.css';
 

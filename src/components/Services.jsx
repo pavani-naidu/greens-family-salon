@@ -1,4 +1,3 @@
-import React from 'react';
 import { Scissors, Palette, Sparkles, Smile, Flower2, HeartHandshake, Baby, Star } from 'lucide-react';
 import './Services.css';
 
