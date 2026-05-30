@@ -25,4 +25,5 @@ dist-ssr
 
 # Agent directories
 .agents/
+.vite/
 
